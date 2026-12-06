@@ -6935,3 +6935,32 @@ future maintenance.
 
 **Status:** Production verification pending.
 
+### Production Integration Verification
+
+- Verified all three legacy game URLs return HTTP 301 redirects
+  to the official Venom-Sprint domain.
+- Verified both production websites return HTTP 200.
+- Updated the Venom-Sprint live URL through the production Admin CMS.
+- Preserved the Play Game action for the externally hosted game.
+- Successfully completed all seven browser verification checks.
+
+### Redundant Game Deployment Removal
+
+- Removed 16 tracked files from the portfolio-hosted game directory.
+- Removed 3,689 lines of redundant game code.
+- Reduced deployed static assets by approximately 2.6 MB.
+- Preserved permanent redirects for previously shared game URLs.
+- Preserved the standalone Venom-Sprint repository and global leaderboard.
+- Retained historical game implementation in Git history.
+
+### Post-Removal Local Validation
+
+- ESLint validation passed.
+- Vite production build passed.
+- Successfully transformed 54 modules.
+- Verified permanent redirects in the production build.
+- Verified the redundant game directory is absent from the build.
+- No additional dependencies introduced.
+- No additional migration expenses incurred.
+
+**Status:** Post-removal production verification pending.
