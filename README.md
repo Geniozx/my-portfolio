@@ -6882,3 +6882,56 @@ The final release documentation is prepared for publication through the project'
 - [x] Phase 18E — Deployment
 - [x] Phase 18F — Production QA
 - [x] Phase 18G — Final Documentation & Release
+
+---
+
+## Venom-Sprint 2.1 — Official Domain Migration
+
+### Portfolio Integration Update
+
+Venom-Sprint now has a dedicated official production domain:
+
+https://venomsprint.com/
+
+The portfolio integration is being transitioned to the official
+domain to eliminate duplicate game deployments and simplify
+future maintenance.
+
+### Game Classification Compatibility
+
+- Extended playable game detection to recognize project types
+  containing the word Game.
+- Preserved compatibility with existing internal game URLs.
+- Preserved the Play Game action for externally hosted games.
+- No database schema or backend API changes required.
+
+### Legacy URL Compatibility
+
+- Configured permanent Netlify redirects for legacy Venom-Sprint
+  game routes.
+- Configured forced redirects to override existing game files.
+- Preserved the React SPA fallback configuration.
+- Retained existing game files pending production verification.
+
+### Pre-Deployment Validation
+
+- ESLint validation passed.
+- Vite production build passed.
+- Successfully transformed 54 modules.
+- Verified redirect configuration in the production build.
+- No additional dependencies introduced.
+
+### Remaining Migration Tasks
+
+- Verify production redirects.
+- Update the Venom-Sprint live URL through the Admin CMS.
+- Verify project case-study button behavior.
+- Remove redundant portfolio-hosted game files.
+- Complete final production verification.
+
+**Official game URL:** https://venomsprint.com/
+
+**Migration date:** December 6, 2026
+
+**Status:** Production verification pending.
+

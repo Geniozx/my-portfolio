@@ -10,6 +10,7 @@ function ProjectCaseStudyModal({ project, onClose }) {
         project?.images?.filter((image) => !image.is_cover) || [];
 
     const isPlayableGame =
+        /\bgame\b/i.test(project?.project_type || "") ||
         project?.live_url?.startsWith("/games/");
 
     useEffect(() => {
